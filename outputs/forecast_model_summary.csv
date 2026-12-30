@@ -1,0 +1,6 @@
+model,portfolio_wape,fold_product_wins
+holt_damped_trend,0.5629053908065571,10
+ensemble_naive_holt,0.5699266087790436,4
+naive_last_4wk_mean,0.6121284968926403,7
+trend_fourier_seasonal,0.6818285886177001,6
+seasonal_naive_52wk,0.8784728528945634,3

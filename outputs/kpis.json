@@ -1,0 +1,69 @@
+{
+  "shipments": 10324,
+  "vendors": 73,
+  "countries": 43,
+  "years": "2006-2015",
+  "on_time_rate": 0.8851,
+  "median_delay_days_when_late": 12.0,
+  "direct_drop_on_time_rate": 0.9474,
+  "median_lead_time_days_direct_drop": 92.0,
+  "fulfilment_split": [
+    {
+      "Fulfill Via": "Direct Drop",
+      "shipments": 4920,
+      "on_time_rate": 0.9474,
+      "median_delay_days_when_late": 13.0,
+      "median_lead_time_days": 92.0
+    },
+    {
+      "Fulfill Via": "From RDC",
+      "shipments": 5404,
+      "on_time_rate": 0.8285,
+      "median_delay_days_when_late": 12.0,
+      "median_lead_time_days": NaN
+    }
+  ],
+  "vendors_scored": 20,
+  "vendors_flagged": 3,
+  "sales_rows_raw": 1067371,
+  "sales_rows_clean": 1003214,
+  "products_forecast": 10,
+  "holdout_weeks": 13,
+  "model_summary": [
+    {
+      "model": "holt_damped_trend",
+      "portfolio_wape": 0.5629,
+      "fold_product_wins": 10
+    },
+    {
+      "model": "ensemble_naive_holt",
+      "portfolio_wape": 0.5699,
+      "fold_product_wins": 4
+    },
+    {
+      "model": "naive_last_4wk_mean",
+      "portfolio_wape": 0.6121,
+      "fold_product_wins": 7
+    },
+    {
+      "model": "trend_fourier_seasonal",
+      "portfolio_wape": 0.6818,
+      "fold_product_wins": 6
+    },
+    {
+      "model": "seasonal_naive_52wk",
+      "portfolio_wape": 0.8785,
+      "fold_product_wins": 3
+    }
+  ],
+  "abc_products": {
+    "A": 811,
+    "B": 958,
+    "C": 1989
+  },
+  "abc_revenue_share": {
+    "A": 80.0,
+    "B": 15.0,
+    "C": 5.0
+  }
+}

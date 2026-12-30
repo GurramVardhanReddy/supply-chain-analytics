@@ -1,0 +1,17 @@
+dataset,check,rows
+shipments,rows,10324
+shipments,duplicate IDs,0
+shipments,missing scheduled date,0
+shipments,missing delivered date,0
+shipments,PO date missing (regional-centre stock or not captured),5732
+shipments,freight not a number (bundled or cross-referenced),4126
+shipments,weight not a number,3952
+shipments,negative lead time (set to missing),5
+sales,rows,1067371
+sales,cancellation lines,19494
+sales,quantity <= 0,22950
+sales,price <= 0,6207
+sales,"non-product codes (postage, fees, adjustments)",6093
+sales,exact duplicate lines,34335
+sales,missing customer ID (kept: demand still real),243007
+sales,rows kept after cleaning,1003214
